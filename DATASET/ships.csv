@@ -1,0 +1,10 @@
+ship_id,capacity_teu,initial_port_id
+ship_01,260,0
+ship_02,260,1
+ship_03,260,2
+ship_04,260,3
+ship_05,260,4
+ship_06,260,5
+ship_07,244,6
+ship_08,156,7
+ship_09,24,8
